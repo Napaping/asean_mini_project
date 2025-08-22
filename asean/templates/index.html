@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Asean</h1>
+<div class = "row"> 
+    {% for s in asean %}
+    <div class = "col">
+        <div class="card text-bg-light mb-3" style="width: 18rem;">
+            <img src="{{s.image_url}}" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">{{s.Country}}</h5>
+              <p  class="card-text">Capital : {{s.Capital}}</p>
+              <a href="{{s.Country}}" class="btn btn-outline-primary">Details</a>
+            </div>
+          </div>
+
+    </div>
+    {%endfor%}
+</div>
+
+{% endblock %}
